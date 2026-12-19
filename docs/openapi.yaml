@@ -1,0 +1,17 @@
+openapi: 3.0.3
+info:
+  title: ParikshaHub API
+  version: 0.1.0
+  description: API specification for ParikshaHub public, admin, and department endpoints.
+servers:
+  - url: http://localhost:4000
+    description: Local server
+paths:
+  /health:
+    get:
+      summary: Health check
+      responses:
+        '200':
+          description: OK
+components:
+  schemas: {}
